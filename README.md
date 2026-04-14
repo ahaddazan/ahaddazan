@@ -3,7 +3,7 @@
 <h2>👨‍💻 Networking Projects:</h2>
 
 - <b>Configuring Static Routes<b>
-  - [Configuring Static Routes](https://github.com/ahaddazan/tree/main/Static-Routing)
+  - [Configuring Static Routes](https://github.com/ahaddazan/CCNA--LABS/tree/main/Static-Routing)
 - <b>STP & STP Toolkit<b>
   - [Configuring STP & STP Toolkit](https://github.com/ahaddazan/CCNA--LABS/tree/main/ConfiguringSTP)
 
