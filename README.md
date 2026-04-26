@@ -6,6 +6,8 @@
   - [Configuring Static Routes](https://github.com/ahaddazan/CCNA--LABS/tree/main/Static-Routing)
 - <b>STP & STP Toolkit<b>
   - [Configuring STP & STP Toolkit](https://github.com/ahaddazan/CCNA--LABS/tree/main/ConfiguringSTP)
+- <b>IPv6 Static Routes<b>
+  - [Configuring IPV6 Static Routes](https://github.com/ahaddazan/CCNA--LABS/tree/main/IPV6-Static-Routes)
 
 <h2>🖨️ IT Support Projects:</h2>
 
