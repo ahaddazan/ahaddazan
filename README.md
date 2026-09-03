@@ -15,8 +15,11 @@
   - [Configuring Users](https://github.com/ahaddazan/IT-SUPPORT-PORTFOLIO/tree/main/Configuring-users)
 - <b>Jira Ticketing System<b>
   - [Jira Hands-on](https://github.com/ahaddazan/IT-SUPPORT-PORTFOLIO/tree/main/Jira-HandsOn)
-  
 
+<h2>💻 Identity & Access Adminstrator Work</h2>  
+
+- <b>Entra ID Hardening<b>
+  - [Sopilot.site Company Scenario](https://github.com/ahaddazan/IAMwork/tree/main/EntraID-IAM-Hardening)
 
 <h2>📜Certifications:</h2>
 
