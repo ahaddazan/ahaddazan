@@ -1,4 +1,4 @@
-<h1>Hi, I'm Ahad! <br/><a href="https://github.com/ahaddazan"> <a href="https://www.linkedin.com/in/ahaddazan/">Cybersecurity and Networking Student </h1>
+<h1>Hi, I'm Ahad! <br/><a>Cybersecurity and Networking Student </h1>
 
 <h2>👨‍💻 Networking Projects:</h2>
 
