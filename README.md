@@ -27,11 +27,6 @@
   - [Certificate](https://coursera.org/share/988a1e56b78517e3c263821a155c5eac)
 - <b>Harvard CS50 Introduction to Cybersecurity<b>
   - [Certificate](https://certificates.cs50.io/c15b7a47-ea0d-40ee-bb81-36b506035d6b.pdf?size=letter)
-- <b>Forage MasterCard Virtual Simulation<b>
-  - [Certificate](https://www.theforage.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_692593222cc14a8b16899fc1_1766919495300_completion_certificate.pdf)
-- <b>Tryhackme<b>
-  - [Advent Of Cyber 2025](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-JEIFTJSGUI.pdf)
-
 
 <h2> 🤳 Connect with me:</h2>
 
